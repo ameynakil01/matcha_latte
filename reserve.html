@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Table — Matcha Latte</title>
+  <meta name="description" content="Reserve your cozy table at Matcha Latte in Kolhapur. Freshly whisked matcha, specialty lattes, and handmade pastries.">
+  <meta property="og:title" content="Book a Table — Matcha Latte">
+  <meta property="og:description" content="Reserve your cozy corner at Matcha Latte in Kolhapur.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/reserve-bg.jpg">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/reserve.css">
+</head>
+<body id="top" class="reservation-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Matcha Latte Home">
+        <img src="assets/images/logo-matcha-dark.png" alt="Matcha Latte logo" class="logo-img" width="56" height="48">
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span class="hamburger-bar"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#story" class="nav-link">Our Story</a></li>
+          <li><a href="index.html#menu" class="nav-link">Menu</a></li>
+          <li><a href="index.html" class="btn btn-nav-cta btn-sm">Home</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="reservation" class="reservation" aria-labelledby="reservation-title">
+      <div class="container">
+        <header class="reservation-header">
+          <p class="section-eyebrow">Reservations &bull; Kolhapur</p>
+          <h1 id="reservation-title" class="reservation-title">Book a <em>Table.</em></h1>
+          <p class="reservation-subtitle">Reserve your cozy corner for slow-whisked matcha, specialty lattes, and fresh sourdough.</p>
+        </header>
+
+        <form class="booking-form" action="#" method="post">
+          <fieldset class="form-group-box">
+            <legend class="form-legend">Guest Details</legend>
+
+            <div class="form-field">
+              <label for="guest-name" class="form-label">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="guest-name"
+                name="guest-name"
+                aria-describedby="name-hint"
+                autocomplete="name"
+                minlength="2"
+                placeholder="Full Name"
+                required>
+              <p id="name-hint" class="field-hint">Enter at least 2 characters.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="guest-email" class="form-label">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="guest-email"
+                  name="guest-email"
+                  aria-describedby="email-hint"
+                  autocomplete="email"
+                  placeholder="name@gmail.com"
+                  required>
+                <p id="email-hint" class="field-hint">We&rsquo;ll send your confirmation here.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-phone" class="form-label">Contact Number <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="guest-phone"
+                  name="guest-phone"
+                  aria-describedby="phone-hint"
+                  autocomplete="tel"
+                  inputmode="numeric"
+                  pattern="[0-9]{10}"
+                  placeholder="10-digit mobile number"
+                  required>
+                <p id="phone-hint" class="field-hint">10-digit contact number (numbers only).</p>
+              </div>  
+              
+              <div class="form-field">
+                <label for="guest-date" class="form-label">Date <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="date"
+                  id="guest-date"
+                  name="guest-date"
+                  aria-describedby="date-hint"
+                  required>
+                <p id="date-hint" class="field-hint">Choose your preferred dining date.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-time" class="form-label">Time <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="time"
+                  id="guest-time"
+                  name="guest-time"
+                  aria-describedby="time-hint"
+                  min="08:00"
+                  max="21:30"
+                  required>
+                <p id="time-hint" class="field-hint">Open daily 8 AM &ndash; 10 PM (last seating 9:30 PM).</p>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-count" class="form-label">Guests <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="guest-count" name="guest-count" required>
+                  <option value="" disabled selected>Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                  <option value="8">8+ Guests</option>
+                </select>
+                <p class="field-hint">For groups larger than 8, please call us ahead.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-seating" class="form-label">Seating Preference</label>
+                <select id="guest-seating" name="guest-seating">
+                  <option value="any" selected>No preference</option>
+                  <option value="window">Window corner</option>
+                  <option value="indoor">Indoor calm table</option>
+                  <option value="outdoor">Outdoor patio</option>
+                </select>
+                <p class="field-hint">Subject to availability upon arrival.</p>
+              </div>
+
+
+          </fieldset>
+
+          <div class="form-actions">
+            <p class="form-note">Open daily &bull; 8 AM &ndash; 10 PM &bull; No prepayment needed.</p>
+            <button type="submit" class="btn btn-primary form-submit">Confirm Reservation</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="assets/images/logo-matcha-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="assets/images/logo-matcha.png" alt="Matcha Latte" class="footer-logo-img" width="42" height="36">
+        </picture>
+        <p>&copy; 2026 Matcha Latte. All rights reserved.</p>
+      </div>
+
+      <div class="footer-meta">
+        <span class="footer-hours">Kolhapur &bull; 8 AM &ndash; 10 PM</span>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Mobile menu: add solid header color when menu is open
+    var navToggle = document.getElementById('nav-toggle');
+    var siteHeader = document.querySelector('.site-header');
+
+    if (navToggle && siteHeader) {
+      navToggle.addEventListener('change', function () {
+        if (navToggle.checked) {
+          siteHeader.classList.add('menu-open');
+        } else {
+          siteHeader.classList.remove('menu-open');
+        }
+      });
+    }
+
+    // 2. Stop users from selecting a past date
+    var dateInput = document.getElementById('guest-date');
+    if (dateInput) {
+      var today = new Date();
+      var year = today.getFullYear();
+      var month = String(today.getMonth() + 1).padStart(2, '0');
+      var day = String(today.getDate()).padStart(2, '0');
+      dateInput.min = year + '-' + month + '-' + day;
+    }
+  </script>
+</body>
+</html>

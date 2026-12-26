@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matcha Latte — Artisanal Cafe &amp; Table Booking</title>
+  <meta name="description" content="Freshly whisked matcha, specialty lattes, and handmade pastries. Browse our menu and reserve your table online.">
+  <meta property="og:title" content="Matcha Latte — Artisanal Cafe">
+  <meta property="og:description" content="Browse our handcrafted menu and book a cozy table online.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-macro.jpg">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body id="top" class="home-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Matcha Latte Home">
+        <img src="assets/images/logo-matcha-dark.png" alt="Matcha Latte logo" class="logo-img" width="56" height="48">
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span class="hamburger-bar"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="reserve.html" class="btn btn-nav-cta btn-sm">Book a Table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-bg" aria-hidden="true">
+    <video
+      class="hero-bg-media"
+      autoplay
+      loop
+      muted
+      playsinline
+      preload="auto"
+      poster="assets/images/hero-macro.jpg">
+      <source src="assets/images/hero-macro-vid.mp4" type="video/mp4">
+    </video>
+    <div class="hero-glow"></div>
+    <div class="hero-overlay"></div>
+  </div>
+
+  <main>
+    <section id="hero" class="hero">
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Kolhapur &bull; Open Daily 8 AM &ndash; 10 PM
+          </p>
+          <h1 class="hero-title">Whisked Fresh,<br><em>Brewed Slow.</em></h1>
+          <p class="hero-subtitle">Ceremonial-grade matcha, silky soy &amp; oat lattes, and warm sourdough pastries in a calm corner of the city.</p>
+
+          <div class="hero-actions">
+            <a href="reserve.html" class="btn btn-hero-primary">Reserve a Table</a>
+            <a href="#menu" class="btn btn-hero-outline">Explore Menu</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-bottom-bar">
+        <ul class="hero-highlights" aria-label="Cafe highlights">
+          <li>Ceremonial Matcha</li>
+          <li class="hero-sep" aria-hidden="true">&bull;</li>
+          <li>Soy &amp; Oat Milk</li>
+          <li class="hero-sep" aria-hidden="true">&bull;</li>
+          <li>Slow-Crafted Daily</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="story" class="story" aria-labelledby="story-title">
+      <div class="container story-inner">
+        <div class="story-media">
+          <img
+            src="assets/images/story-whisk.jpg"
+            alt="Hands gently whisking vibrant green ceremonial matcha with a bamboo whisk in a speckled ceramic bowl beside a bamboo scoop and dish of matcha powder"
+            class="story-img"
+            width="864"
+            height="1152"
+            loading="lazy">
+        </div>
+
+        <div class="story-content">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 id="story-title" class="story-title">Made for unhurried <em>mornings.</em></h2>
+          <p class="story-copy">
+            Born in Kolhapur as a pause from loud, rushed caf&eacute;s&mdash;every cup is whisked fresh by hand using stone-ground ceremonial matcha and creamy plant milks.
+          </p>
+
+          <ol class="ritual-card" aria-label="Our 3-step slow ritual">
+            <li class="ritual-step">
+              <span class="ritual-num" aria-hidden="true">01</span>
+              <div class="ritual-text">
+                <h3>Sourced</h3>
+                <p>Stone-ground ceremonial matcha with a naturally smooth finish.</p>
+              </div>
+            </li>
+            <li class="ritual-step">
+              <span class="ritual-num" aria-hidden="true">02</span>
+              <div class="ritual-text">
+                <h3>Whisked</h3>
+                <p>Prepared to order with a bamboo <em>chasen</em>&mdash;never rushed or premixed.</p>
+              </div>
+            </li>
+            <li class="ritual-step">
+              <span class="ritual-num" aria-hidden="true">03</span>
+              <div class="ritual-text">
+                <h3>Served Slow</h3>
+                <p>Poured warm or over ice with silky soy or oat milk.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section id="menu" class="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="menu-header">
+          <p class="section-eyebrow">The Menu</p>
+          <h2 id="menu-title" class="menu-title">Whisked, poured &amp; baked <em>daily.</em></h2>
+          <p class="menu-subtitle">Ceremonial matcha, specialty lattes, luxe patisserie, and warm sourdough plates&mdash;crafted slowly in small batches.</p>
+        </header>
+
+        <article class="bestseller-card">
+          <div class="bestseller-media">
+            <img
+              src="assets/images/hero_matcha_2.png"
+              alt="Ceremonial Uji matcha latte with delicate white leaf art in a ceramic cup on dark wood"
+              class="bestseller-img"
+              width="600"
+              height="600"
+              loading="lazy">
+          </div>
+          <div class="bestseller-body">
+            <div class="menu-badges">
+              <span class="badge badge-primary">Bestseller</span>
+              <span class="badge">Vegan Option</span>
+            </div>
+            <div class="bestseller-heading">
+              <h3>Ceremonial Uji Matcha Latte</h3>
+              <span class="menu-price">&#8377;280</span>
+            </div>
+            <p class="bestseller-copy">
+              First-harvest stone-ground Uji matcha hand-whisked to a velvet microfoam and poured over your choice of silky soy, oat, or fresh dairy milk. Naturally sweet with zero bitterness.
+            </p>
+            <div class="bestseller-meta">
+              <span>Hot / Iced</span>
+              <span aria-hidden="true">&bull;</span>
+              <span>Soya &middot; Oat &middot; Dairy</span>
+              <span aria-hidden="true">&bull;</span>
+              <span>Whisked to Order</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button
+            type="button"
+            class="menu-tab is-active"
+            role="tab"
+            id="tab-matcha"
+            aria-selected="true"
+            aria-controls="panel-matcha">
+            Matcha
+          </button>
+          <button
+            type="button"
+            class="menu-tab"
+            role="tab"
+            id="tab-lattes"
+            aria-selected="false"
+            aria-controls="panel-lattes"
+            tabindex="-1">
+            Lattes
+          </button>
+          <button
+            type="button"
+            class="menu-tab"
+            role="tab"
+            id="tab-desserts"
+            aria-selected="false"
+            aria-controls="panel-desserts"
+            tabindex="-1">
+            Luxe Desserts
+          </button>
+          <button
+            type="button"
+            class="menu-tab"
+            role="tab"
+            id="tab-food"
+            aria-selected="false"
+            aria-controls="panel-food"
+            tabindex="-1">
+            Food
+          </button>
+        </div>
+
+        <div class="menu-panels">
+          <div id="panel-matcha" class="menu-panel is-active" role="tabpanel" aria-labelledby="tab-matcha">
+            <ul class="menu-grid">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Usucha Traditional Bowl</h3>
+                  <span class="menu-price">&#8377;240</span>
+                </div>
+                <p class="menu-item-desc">Pure ceremonial matcha whisked with warm filtered water in a stoneware chawan.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Classic</span>
+                  <span>Hot</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Iced Soy Cloud Matcha</h3>
+                  <span class="menu-price">&#8377;290</span>
+                </div>
+                <p class="menu-item-desc">Vibrant matcha poured over crystal ice and cold-frothed vanilla soy cream.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Signature</span>
+                  <span>Iced &middot; Vegan</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Hojicha Roasted Latte</h3>
+                  <span class="menu-price">&#8377;270</span>
+                </div>
+                <p class="menu-item-desc">Slow-roasted Japanese green tea with warm toasted caramel and cocoa notes.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Low Caffeine</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Yuzu Tonic Matcha</h3>
+                  <span class="menu-price">&#8377;310</span>
+                </div>
+                <p class="menu-item-desc">Sparkling botanical tonic layered with citrus yuzu and whisked emerald matcha.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Refreshing</span>
+                  <span>Iced &middot; Vegan</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Strawberry Cream Matcha</h3>
+                  <span class="menu-price">&#8377;320</span>
+                </div>
+                <p class="menu-item-desc">House strawberry compote topped with chilled oat milk and frothy matcha.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Seasonal</span>
+                  <span>Iced &middot; Vegan</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Dirty Espresso Matcha</h3>
+                  <span class="menu-price">&#8377;310</span>
+                </div>
+                <p class="menu-item-desc">Double ristretto poured gently between cold oat milk and ceremonial matcha.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Bold</span>
+                  <span>Iced</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div id="panel-lattes" class="menu-panel" role="tabpanel" aria-labelledby="tab-lattes" hidden>
+            <ul class="menu-grid">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">House Oat Latte</h3>
+                  <span class="menu-price">&#8377;250</span>
+                </div>
+                <p class="menu-item-desc">Double-shot single-origin espresso folded into creamy micro-foamed oat milk.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Bestseller</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Honey Cinnamon Soy Latte</h3>
+                  <span class="menu-price">&#8377;265</span>
+                </div>
+                <p class="menu-item-desc">Silky soy milk infused with wildflower honey and cracked Ceylon cinnamon.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Warming</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Salted Brown Butter Latte</h3>
+                  <span class="menu-price">&#8377;290</span>
+                </div>
+                <p class="menu-item-desc">Nutty caramelized brown-butter espresso finished with delicate sea-salt crema.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Signature</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Madagascar Vanilla Bean Latte</h3>
+                  <span class="menu-price">&#8377;275</span>
+                </div>
+                <p class="menu-item-desc">Real vanilla pod syrup paired with velvety espresso and your choice of milk.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Classic</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Cardamom Rose Latte</h3>
+                  <span class="menu-price">&#8377;280</span>
+                </div>
+                <p class="menu-item-desc">Damascus rose and crushed green cardamom steeped into smooth steamed milk.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">House Special</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Dark Cocoa Mocha</h3>
+                  <span class="menu-price">&#8377;285</span>
+                </div>
+                <p class="menu-item-desc">70% single-origin dark chocolate melted with rich espresso and silky foam.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Indulgent</span>
+                  <span>Hot / Iced</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div id="panel-desserts" class="menu-panel" role="tabpanel" aria-labelledby="tab-desserts" hidden>
+            <ul class="menu-grid">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Uji Matcha Basque Cheesecake</h3>
+                  <span class="menu-price">&#8377;380</span>
+                </div>
+                <p class="menu-item-desc">Caramelized crust with a molten matcha center, served with whipped mascarpone.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Signature</span>
+                  <span>Served Chilled</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Kyoto Matcha Tiramisu</h3>
+                  <span class="menu-price">&#8377;360</span>
+                </div>
+                <p class="menu-item-desc">Matcha-soaked savoiardi layered with airy mascarpone and dusted green tea.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Bestseller</span>
+                  <span>Vegetarian</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Pistachio Rose Entremet</h3>
+                  <span class="menu-price">&#8377;410</span>
+                </div>
+                <p class="menu-item-desc">Roasted pistachio mousse, raspberry confit, and delicate almond sponge.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Luxe</span>
+                  <span>Contains Nuts</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Dark Chocolate Hazelnut Tart</h3>
+                  <span class="menu-price">&#8377;340</span>
+                </div>
+                <p class="menu-item-desc">Glossy 70% ganache over toasted hazelnut praline in crisp cocoa pastry.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Indulgent</span>
+                  <span>Contains Nuts</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Yuzu White Choc Mille-Cr&ecirc;pe</h3>
+                  <span class="menu-price">&#8377;390</span>
+                </div>
+                <p class="menu-item-desc">Hand-stacked paper-thin cr&ecirc;pes filled with bright yuzu curd and cream.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Seasonal</span>
+                  <span>Vegetarian</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Black Sesame Panna Cotta</h3>
+                  <span class="menu-price">&#8377;320</span>
+                </div>
+                <p class="menu-item-desc">Silky toasted black sesame custard finished with golden honey drizzle.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Chef&rsquo;s Pick</span>
+                  <span>Gluten-Free</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div id="panel-food" class="menu-panel" role="tabpanel" aria-labelledby="tab-food" hidden>
+            <ul class="menu-grid">
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Truffle Mushroom Tartine</h3>
+                  <span class="menu-price">&#8377;360</span>
+                </div>
+                <p class="menu-item-desc">Wild mushrooms, fresh thyme, whipped ricotta, and truffle oil on warm sourdough.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Signature</span>
+                  <span>Served Warm</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Avocado &amp; Yuzu Chili Toast</h3>
+                  <span class="menu-price">&#8377;320</span>
+                </div>
+                <p class="menu-item-desc">Smashed avocado, pickled shallots, toasted sesame, and citrus chili flakes.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Vegan</span>
+                  <span>All-Day</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Burrata &amp; Tomato Flatbread</h3>
+                  <span class="menu-price">&#8377;420</span>
+                </div>
+                <p class="menu-item-desc">Creamy burrata, slow-roasted heirloom tomatoes, basil oil, and aged balsamic.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Luxe</span>
+                  <span>Shareable</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Smoked Cheddar &amp; Kimchi Melt</h3>
+                  <span class="menu-price">&#8377;340</span>
+                </div>
+                <p class="menu-item-desc">Griddled sourdough with aged cheddar, house kimchi, and scallion butter.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Served Warm</span>
+                  <span>Vegetarian</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Japanese Egg &amp; Chive Sando</h3>
+                  <span class="menu-price">&#8377;290</span>
+                </div>
+                <p class="menu-item-desc">Fluffy soft-set tamago salad tucked between pillowy milk bread and white pepper.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">House Favorite</span>
+                  <span>Vegetarian</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <h3 class="menu-item-name">Matcha Butter Croissant</h3>
+                  <span class="menu-price">&#8377;260</span>
+                </div>
+                <p class="menu-item-desc">Flaky laminated French croissant filled with white-chocolate matcha cream.</p>
+                <div class="menu-item-meta">
+                  <span class="item-tag">Freshly Baked</span>
+                  <span>Vegetarian</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="menu-note">
+          Complimentary milk swaps: <strong>Soy</strong>, <strong>Oat</strong> &amp; <strong>Almond</strong>. Please let our team know of any nut, gluten, or dairy allergies.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-matcha-dark.png" alt="Matcha Latte" class="footer-logo-img" width="42" height="36">
+        <p>&copy; 2026 Matcha Latte. All rights reserved.</p>
+      </div>
+
+      <div class="footer-meta">
+        <span class="footer-hours">Kolhapur &bull; 8 AM &ndash; 10 PM</span>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Mobile menu: add solid header color when menu is open
+    var navToggle = document.getElementById('nav-toggle');
+    var siteHeader = document.querySelector('.site-header');
+
+    if (navToggle && siteHeader) {
+      navToggle.addEventListener('change', function () {
+        if (navToggle.checked) {
+          siteHeader.classList.add('menu-open');
+        } else {
+          siteHeader.classList.remove('menu-open');
+        }
+      });
+    }
+
+    // 2. Dark header bar appears after scrolling down to Our Story
+    var storySection = document.getElementById('story');
+
+    function updateHeaderOnScroll() {
+      if (!siteHeader || !storySection) {
+        return;
+      }
+      var storyTop = storySection.getBoundingClientRect().top;
+      if (storyTop <= siteHeader.offsetHeight) {
+        siteHeader.classList.add('is-scrolled');
+      } else {
+        siteHeader.classList.remove('is-scrolled');
+      }
+    }
+
+    window.addEventListener('scroll', updateHeaderOnScroll);
+    window.addEventListener('resize', updateHeaderOnScroll);
+    updateHeaderOnScroll();
+
+    // 3. Pause background video if user prefers less motion
+    var heroVideo = document.querySelector('.hero-bg-media');
+    if (heroVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      heroVideo.pause();
+    }
+
+    // 4. Menu category tabs (Matcha, Lattes, Luxe Desserts, Food)
+    var menuTabs = document.querySelectorAll('.menu-tab');
+    var menuPanels = document.querySelectorAll('.menu-panel');
+
+    function openMenuTab(clickedTab) {
+      var targetId = clickedTab.getAttribute('aria-controls');
+
+      for (var i = 0; i < menuTabs.length; i++) {
+        var isSelected = menuTabs[i] === clickedTab;
+        menuTabs[i].classList.toggle('is-active', isSelected);
+        menuTabs[i].setAttribute('aria-selected', isSelected);
+        menuTabs[i].tabIndex = isSelected ? 0 : -1;
+      }
+
+      for (var j = 0; j < menuPanels.length; j++) {
+        var isMatch = menuPanels[j].id === targetId;
+        menuPanels[j].classList.toggle('is-active', isMatch);
+        menuPanels[j].hidden = !isMatch;
+      }
+    }
+
+    for (var k = 0; k < menuTabs.length; k++) {
+      menuTabs[k].addEventListener('click', function () {
+        openMenuTab(this);
+      });
+    }
+  </script>
+</body>
+</html>
