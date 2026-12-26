@@ -1,0 +1,218 @@
+/* ===== Page Layout & Sections ===== */
+
+/* Header stays fixed at the top of the screen */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: transparent;
+  transition: background-color 0.25s ease;
+}
+
+/* Solid background when mobile menu is open */
+.site-header.menu-open {
+  background-color: var(--dark-bg);
+}
+
+/* Blurred dark bar after scrolling past the hero */
+.home-page .site-header.is-scrolled {
+  background-color: rgba(23, 26, 14, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(245, 242, 238, 0.14);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--header-height);
+  gap: 16px;
+}
+
+/* Fixed video stays behind the entire home page */
+.home-page {
+  background-color: var(--dark-bg);
+}
+
+.page-bg {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--dark-bg);
+}
+
+.home-page main,
+.home-page .site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero section fills the full screen */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  color: var(--dark-text);
+}
+
+/* Dark gradient over the video so text is easy to read */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  background: linear-gradient(
+    to bottom,
+    rgba(23, 26, 14, 0.65) 0%,
+    rgba(23, 26, 14, 0.35) 50%,
+    rgba(23, 26, 14, 0.62) 100%
+  );
+}
+
+.hero-inner {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-top: 112px;
+  padding-bottom: 36px;
+}
+
+.hero-content {
+  max-width: 640px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.hero-bottom-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+/* Our Story section (1 column on phone) */
+.story {
+  padding: 64px 0;
+  color: var(--dark-text);
+}
+
+.story-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+/* Menu section (1 column on phone) */
+.menu {
+  padding: 56px 0 72px;
+}
+
+.bestseller-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: var(--dark-card);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.3);
+  margin-bottom: 32px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--bg);
+  border-top: 1px solid var(--border);
+  padding: 28px 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.home-page .site-footer {
+  background-color: rgba(23, 26, 14, 0.88);
+  border-top-color: rgba(245, 242, 238, 0.16);
+  color: var(--dark-muted);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.footer-brand,
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Phone screens: stack hero buttons neatly */
+@media (max-width: 480px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    height: 50px;
+  }
+}
+
+/* Tablet and Laptop screens (768px and wider) */
+@media (min-width: 768px) {
+  .hero-inner {
+    padding-top: 128px;
+    padding-bottom: 48px;
+  }
+
+  .story {
+    padding: 96px 0;
+  }
+
+  .story-inner {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 56px;
+  }
+
+  .menu {
+    padding: 80px 0 96px;
+  }
+
+  .bestseller-card {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+}
