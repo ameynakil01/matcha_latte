@@ -138,12 +138,34 @@
         <article class="bestseller-card">
           <div class="bestseller-media">
             <img
-              src="assets/images/hero_matcha_2.png"
+              src="assets/images/uji_matcha.avif"
               alt="Ceremonial Uji matcha latte with delicate white leaf art in a ceramic cup on dark wood"
               class="bestseller-img"
               width="600"
               height="600"
               loading="lazy">
+            <div class="steam" aria-hidden="true">
+              <svg class="steam-wisp wisp-1" viewBox="0 0 60 160" fill="none">
+                <path d="M30 155 C12 125, 48 95, 26 65 C10 42, 42 24, 30 5" stroke="url(#steamGrad)" stroke-width="7" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="steamGrad" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                    <stop offset="30%" stop-color="#ffffff" stop-opacity="0.78"/>
+                    <stop offset="70%" stop-color="#f5f2ee" stop-opacity="0.42"/>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <svg class="steam-wisp wisp-2" viewBox="0 0 60 160" fill="none">
+                <path d="M32 155 C48 122, 12 92, 34 58 C48 36, 18 22, 28 5" stroke="url(#steamGrad)" stroke-width="9" stroke-linecap="round"/>
+              </svg>
+              <svg class="steam-wisp wisp-3" viewBox="0 0 60 160" fill="none">
+                <path d="M28 155 C10 120, 44 88, 28 56 C16 32, 40 20, 32 5" stroke="url(#steamGrad)" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+              <svg class="steam-wisp wisp-4" viewBox="0 0 60 160" fill="none">
+                <path d="M30 155 C44 128, 16 96, 32 62 C44 38, 20 20, 30 5" stroke="url(#steamGrad)" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
           </div>
           <div class="bestseller-body">
             <div class="menu-badges">
@@ -517,21 +539,8 @@
   </footer>
 
   <script>
-    // 1. Mobile menu: add solid header color when menu is open
-    var navToggle = document.getElementById('nav-toggle');
+    // 1. Dark header bar appears after scrolling down to Our Story
     var siteHeader = document.querySelector('.site-header');
-
-    if (navToggle && siteHeader) {
-      navToggle.addEventListener('change', function () {
-        if (navToggle.checked) {
-          siteHeader.classList.add('menu-open');
-        } else {
-          siteHeader.classList.remove('menu-open');
-        }
-      });
-    }
-
-    // 2. Dark header bar appears after scrolling down to Our Story
     var storySection = document.getElementById('story');
 
     function updateHeaderOnScroll() {
@@ -550,13 +559,13 @@
     window.addEventListener('resize', updateHeaderOnScroll);
     updateHeaderOnScroll();
 
-    // 3. Pause background video if user prefers less motion
+    // 2. Pause background video if user prefers less motion
     var heroVideo = document.querySelector('.hero-bg-media');
     if (heroVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       heroVideo.pause();
     }
 
-    // 4. Menu category tabs (Matcha, Lattes, Luxe Desserts, Food)
+    // 3. Menu category tabs (Matcha, Lattes, Luxe Desserts, Food)
     var menuTabs = document.querySelectorAll('.menu-tab');
     var menuPanels = document.querySelectorAll('.menu-panel');
 

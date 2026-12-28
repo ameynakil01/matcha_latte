@@ -11,8 +11,8 @@
   transition: background-color 0.25s ease;
 }
 
-/* Solid background when mobile menu is open */
-.site-header.menu-open {
+/* Solid background when mobile menu is open (CSS-only, no JS) */
+.site-header:has(.nav-toggle:checked) {
   background-color: var(--dark-bg);
 }
 
